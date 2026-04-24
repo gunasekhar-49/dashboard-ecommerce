@@ -64,7 +64,7 @@ tornado==6.4
 traitlets==5.14.1
 typing_extensions==4.9.0
 tzdata==2024.1
-tzlocal==5.2
+tzlocal==5.3.1
 urllib3==2.2.0
 validators==0.22.0
 watchdog==4.0.0
